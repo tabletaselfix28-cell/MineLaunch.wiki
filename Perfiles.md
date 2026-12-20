@@ -7,8 +7,6 @@ Los perfiles (o instancias) permiten mantener diferentes versiones de Minecraft,
 2. **Editar:** Modifica los parámetros de la instancia (versión, memoria RAM, ruta de Java, carpeta de juego).
 3. **Eliminar:** Antes de borrar un perfil, respalda tus mundos y archivos de configuración.
 
-> [!WARNING]
-> **Pendiente de verificar en el código:** Confirmar los nombres exactos de los botones, pestañas y el archivo JSON/INI donde MineLaunch guarda los perfiles.
 
 ## Carpetas independientes y copias de seguridad
 Usar carpetas independientes por perfil evita conflictos entre mods de distintas versiones.
